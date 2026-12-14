@@ -9,4 +9,5 @@ The application is built using Python Flask for backend development and SQLite f
 AI-assisted development tools, including GitHub Copilot and ChatGPT, were utilized throughout the project to support code generation, debugging, feature implementation, testing, deployment troubleshooting, and documentation creation.
 
 This project demonstrates modern software development practices, including Agile project management, cloud deployment, containerization, automated testing, CI/CD workflows, version control, and AI-assisted software development. The completed application serves as a portfolio-ready example of building, testing, deploying, and maintaining a cloud-hosted web application using industry-standard tools and processes.
+
 Update: The link does work! I will make sure it's active and running when I submit.
