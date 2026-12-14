@@ -16,5 +16,4 @@ AI-powered development tools, including GitHub Copilot and ChatGPT, were used to
 This MVP demonstrates the use of modern software development practices, including Agile project management, cloud deployment, containerization, version control workflows, and AI-assisted software development.
 
 
-It's a big mess. Doing better with everything!
-It should also be noted the deployment failed. I'll have to check on that.
+Update: The link does work! I will make sure it's active and running when I submit.
