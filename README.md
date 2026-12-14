@@ -6,7 +6,7 @@ The Minimum Viable Product (MVP) includes essential ticket management features s
 
 The application is built using Python Flask for backend development and SQLite for data storage. Docker is used for containerization, GitHub for version control and collaboration, GitHub Actions for automated testing and continuous integration, Jira for project management, Confluence for project documentation, and Google Cloud Run for cloud deployment.
 
-AI-assisted development tools, including GitHub Copilot and ChatGPT, were utilized throughout the project to support code generation, debugging, feature implementation, testing, deployment troubleshooting, and documentation creation.
+AI-assisted development tools, including Copilot, were utilized throughout the project to support code generation, debugging, feature implementation, testing, deployment troubleshooting, and documentation creation.
 
 This project demonstrates modern software development practices, including Agile project management, cloud deployment, containerization, automated testing, CI/CD workflows, version control, and AI-assisted software development. The completed application serves as a portfolio-ready example of building, testing, deploying, and maintaining a cloud-hosted web application using industry-standard tools and processes.
 
